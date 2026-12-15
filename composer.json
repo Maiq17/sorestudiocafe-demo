@@ -1,0 +1,17 @@
+{
+    "name": "sore/studio-cafe",
+    "description": "SORE Studio Café portfolio demo.",
+    "type": "project",
+    "require": {
+        "php": "^8.4.1",
+        "laravel/framework": "^13.0"
+    },
+    "autoload": {"psr-4": {"App\\": "app/"}},
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ]
+    },
+    "config": {"sort-packages": true, "optimize-autoloader": true}
+}
