@@ -2,6 +2,10 @@
   "name": "sore-studio-cafe",
   "private": true,
   "type": "module",
-  "scripts": {"dev": "vite", "build": "vite build"},
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/build-pages.mjs",
+    "export": "php scripts/export.php && npm run build"
+  },
   "devDependencies": {"vite": "^8.0.0", "laravel-vite-plugin": "^3.0.0"}
 }
